@@ -26,7 +26,7 @@ export function HeroSection() {
           <div className="max-w-3xl mx-auto text-center">
             <h1 className="text-4xl md:text-6xl font-bold text-foreground leading-tight">
               Your Trusted{" "}
-              <span className="bg-gradient-primary bg-clip-text text-transparent">
+              <span className="text-gradient-primary">
                 Financial Partner
               </span>
             </h1>
@@ -37,7 +37,7 @@ export function HeroSection() {
             <div className="mt-8 flex justify-center">
               <Button 
                 size="lg" 
-                className="bg-gradient-primary hover:opacity-90 text-lg px-8"
+                className="bg-gradient-primary hover:opacity-90 text-lg px-8 text-white shadow-lg"
                 onClick={handleApplyNow}
               >
                 Apply Now <ArrowRight className="ml-2" size={20} />
@@ -105,7 +105,7 @@ export function HeroSection() {
             </div>
 
             <Button 
-              className="w-full bg-gradient-primary hover:opacity-90"
+              className="w-full bg-gradient-primary hover:opacity-90 text-white shadow-md"
               asChild
             >
               <a href={`mailto:${emailAddress}?subject=${encodeURIComponent(subject)}`}>
