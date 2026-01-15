@@ -5,11 +5,13 @@ const requirements = [
   "South African citizen or permanent resident",
   "Be 18 years or older",
   "Have a valid South African ID",
-  "Be permanently employed or self-employed",
+  "Be permanently employed",
   "Have a bank account in your name",
   "Earn a minimum of R3,500 per month",
   "Have a clean credit record (no judgments)",
   "Provide 3 months' bank statements",
+  "Provide proof of residence",
+  "Provide most recent payslip",
 ];
 
 export function RequirementsSection() {
