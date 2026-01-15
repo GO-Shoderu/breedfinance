@@ -56,7 +56,7 @@ export function Navbar() {
 
           {/* Desktop Actions */}
           <div className="hidden md:flex items-center gap-3">
-            <Button className="bg-gradient-primary hover:opacity-90" onClick={handleApplyNow}>
+            <Button className="bg-gradient-primary hover:opacity-90 text-white shadow-md" onClick={handleApplyNow}>
               Apply Now
             </Button>
           </div>
@@ -85,7 +85,7 @@ export function Navbar() {
                 </Link>
               ))}
               <div className="pt-4 border-t border-border">
-                <Button className="w-full bg-gradient-primary" onClick={handleApplyNow}>
+                <Button className="w-full bg-gradient-primary text-white shadow-md" onClick={handleApplyNow}>
                   Apply Now
                 </Button>
               </div>
@@ -137,7 +137,7 @@ export function Navbar() {
             </div>
 
             <Button 
-              className="w-full bg-gradient-primary hover:opacity-90"
+              className="w-full bg-gradient-primary hover:opacity-90 text-white shadow-md"
               asChild
             >
               <a href={`mailto:${emailAddress}?subject=${encodeURIComponent(subject)}`}>
