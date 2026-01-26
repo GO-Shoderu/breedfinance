@@ -16,7 +16,7 @@ const testimonials = [
   },
   {
     name: "Mapula Mogoboya",
-    location: "Durban",
+    location: "Polokwane",
     rating: 5,
     text: "I've used Breed Finance twice now. Fast, reliable, and transparent. No hidden fees or surprises.",
   },
