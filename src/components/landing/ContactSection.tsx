@@ -144,8 +144,7 @@ export function ContactSection() {
               </div>
               <div>
                 <h3 className="font-semibold text-foreground">Address</h3>
-                <p className="text-muted-foreground">Sandton, Johannesburg
-South Africa<br />
+                <p className="text-muted-foreground">Johannesburg, South Africa.<br />
                   Sandton, Johannesburg<br />
                   South Africa, 2196
                 </p>
