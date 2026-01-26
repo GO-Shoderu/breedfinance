@@ -4,7 +4,7 @@ import { Card, CardContent } from "@/components/ui/card";
 const testimonials = [
   {
     name: "Thabo Mabitsela",
-    location: "Johannesburg",
+    location: "Tzaneen",
     rating: 5,
     text: "Breed Finance helped me when I needed it most. The application was simple and I had the money in my account within 2 days!",
   },
