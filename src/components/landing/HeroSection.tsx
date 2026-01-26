@@ -16,7 +16,7 @@ export function HeroSection() {
     setIsDialogOpen(true);
   };
 
-  const emailAddress = "info@breedfinance.co.za";
+  const emailAddress = "loans@breedfinance.co.za";
   const subject = "Loan Requirements";
 
   return (

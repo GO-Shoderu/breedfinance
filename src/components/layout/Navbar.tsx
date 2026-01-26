@@ -22,7 +22,7 @@ export function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [isDialogOpen, setIsDialogOpen] = useState(false);
 
-  const emailAddress = "info@breedfinance.co.za";
+  const emailAddress = "loans@breedfinance.co.za";
   const subject = "Loan Requirements";
 
   const handleApplyNow = () => {
