@@ -15,7 +15,7 @@ const testimonials = [
     text: "Professional service from start to finish. The team was helpful and the rates were competitive. Highly recommend!",
   },
   {
-    name: "David N.",
+    name: "Mapula Mogoboya",
     location: "Durban",
     rating: 5,
     text: "I've used Breed Finance twice now. Fast, reliable, and transparent. No hidden fees or surprises.",
