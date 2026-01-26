@@ -10,7 +10,7 @@ const testimonials = [
   },
   {
     name: "Rivoningo Mbalati",
-    location: "Cape Town",
+    location: "Phalaborwa",
     rating: 5,
     text: "Professional service from start to finish. The team was helpful and the rates were competitive. Highly recommend!",
   },
