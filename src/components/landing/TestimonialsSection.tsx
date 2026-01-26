@@ -9,7 +9,7 @@ const testimonials = [
     text: "Breed Finance helped me when I needed it most. The application was simple and I had the money in my account within 2 days!",
   },
   {
-    name: "Sarah K.",
+    name: "Rivoningo Mbalati",
     location: "Cape Town",
     rating: 5,
     text: "Professional service from start to finish. The team was helpful and the rates were competitive. Highly recommend!",
