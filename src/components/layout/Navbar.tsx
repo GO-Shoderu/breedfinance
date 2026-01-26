@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { Menu, X, Mail, FileText } from "lucide-react";
+import breedLogo from "@/assets/breed-finance-logo.png";
 import { Button } from "@/components/ui/button";
 import {
   Dialog,
@@ -35,9 +36,7 @@ export function Navbar() {
       <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
         <nav className="container flex h-16 items-center justify-between">
           <Link to="/" className="flex items-center gap-2">
-            <div className="h-10 w-10 rounded-lg bg-gradient-primary flex items-center justify-center">
-              <span className="text-lg font-bold text-primary-foreground">BF</span>
-            </div>
+            <img src={breedLogo} alt="Breed Finance Logo" className="h-10 w-10 object-contain" />
             <span className="text-xl font-bold text-foreground">Breed Finance</span>
           </Link>
 
